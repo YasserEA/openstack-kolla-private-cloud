@@ -1,0 +1,14 @@
+---
+workaround_ansible_issue_8743: yes
+kolla_base_distro: "ubuntu"
+openstack_release: "master"
+network_interface: "enp0s3"
+neutron_external_interface: "enp0s8"
+kolla_internal_vip_address: "10.0.2.15"
+enable_haproxy: "no"
+nova_compute_virt_type: "qemu"
+enable_cinder: "no"
+docker_registry: "quay.io"
+docker_namespace: "openstack.kolla"
+openstack_tag: "master-ubuntu-noble"
+docker_client_timeout: 600
